@@ -1,16 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewpoint"
-        content="width=device-width, initial-scale=1.0">
-        <title>Learning HTML Foundation- my journey</title>
-        <meta name="description" content="a simple page about my html learning journey, how web pages are structured, and why good head metadata matters.">
-        <meta name="author" content="chideraa stanley">
-        <link rel="icon" href="favicon.ico" type="image/x-icon">
-    </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us- Brightline Web Studio</title>
+</head>
 <body>
-    <h1>my html learning page</h1>
-    <p>this page shows the important things inside the head of an html document.</p>
+    <header>
+        <H1>Brightline Web Studio</H1>
+        <nav aria-label="main navigatin">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/services">view how services</a></li>
+                <li><a href="/about">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>About us</h2>
+        <p>we are a small team helping local busineeses build accessible websites.</p>
+        <img src="team.jpg" alt="Brightline Web studio team of five smiling in the office" width="600" height="400">
+        <h3>Meet the team</h3>
+        <p>from left to right: designers, developers, and support staff who work with directly.</p>
+        <h2>Contact us</h2>
+        <form action="/contact" method="post">
+            <div>
+                <label for="Full-name">Full name</label>
+                <input id="full-name" name="full-name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+                <label for="email">email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div>
+                <button type="submit">send messages</button>
+                <button type="button">log in</button>
+            </div>
+        </form>
+        <p>
+            <a href="/services">View our services</a> to see pricing and example.
+        </p>
+    </main>
+    <footer>
+        <p>&copy; 2026 brightsline web studio</p>
+    </footer>
 </body>
 </html>
