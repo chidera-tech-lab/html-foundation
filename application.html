@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Application form to work with Igwe Chidera Stanley.">
+<title>Apply | Igwe Chidera Stanley</title>
+</head>
+<body>
+<header>
+<h1>Application Form</h1>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../blog.html">Blog</a></li>
+<li><a href="../contact.html">Contact</a></li>
+<li><a href="application.html">Apply</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section>
+<h2>Apply for a Project</h2>
+<figure>
+<img src="../images/chidera-profile.jpg" alt="Portrait of Igwe Chidera Stanley smiling, wearing a white shirt, standing outdoors" width="250">
+<figcaption>This image is loaded from the parent folder using ../images/ path.</figcaption>
+</figure>
+<form action="#" method="post">
+<fieldset>
+<legend>Applicant Information</legend>
+<p><label for="app-name">Full Name:</label><br>
+<input type="text" id="app-name" name="app-name" required></p>
+<p><label for="app-email">Email:</label><br>
+<input type="email" id="app-email" name="app-email" required></p>
+<p><label for="app-phone">Telephone:</label><br>
+<input type="tel" id="app-phone" name="app-phone" required></p>
+<p><label for="app-type">Project Type:</label><br>
+<select id="app-type" name="app-type" required>
+<option value="">Choose one</option>
+<option value="portfolio">Portfolio</option>
+<option value="business">Business</option>
+<option value="school">School</option>
+</select></p>
+<p>Budget Range:</p>
+<p><input type="radio" id="low" name="budget" value="low"><label for="low"> Low</label></p>
+<p><input type="radio" id="medium" name="budget" value="medium"><label for="medium"> Medium</label></p>
+<p><input type="checkbox" id="agree" name="agree" required>
+<label for="agree">I agree to be contacted about this project</label></p>
+<p><label for="details">Project Details:</label><br>
+<textarea id="details" name="details" rows="5" required></textarea></p>
+</fieldset>
+<p><button type="submit">Submit Application</button></p>
+</form>
+<p><a href="../index.html">Back to Home</a></p>
+</section>
+</main>
+<footer><p>&copy; 2026 Igwe Chidera Stanley</p></footer>
+</body>
+</html>
